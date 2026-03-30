@@ -1,0 +1,26 @@
+.menu__wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  margin: 150px 0;
+}
+
+.menu__card h2 {
+  color: white;
+  font-family: Righteous;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.menu__card img {
+  width: 100%;
+}
+
+.menu__card {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.menu__card:hover {
+  transform: scale(1.1);
+}
